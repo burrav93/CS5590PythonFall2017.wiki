@@ -20,6 +20,10 @@ Finally, you will have a file which includes all the words with their counts, ex
 Solution:
 
 I used the text file “para.txt” saved on my desktop. It contains the paragraph as shown below:
+
+**ScreenShots:**
 ![](https://github.com/burrav93/CS5590PythonFall2017/blob/master/pics/1.png)
 
 ![](https://github.com/burrav93/CS5590PythonFall2017/blob/master/pics/2.png)
+
+![](https://github.com/burrav93/CS5590PythonFall2017/blob/master/pics/3.png)

@@ -4,8 +4,8 @@
 
 _**Solution: I gave input as "Passionate about machine learning and learning machine"**_
 
-
 ![](CS5590PythonFall2017/Assignment2/pics-assignment2/task1_solution.png)
+
 
 **2**.With any given number n, Write a program to generate a dictionary that contains (k, k*k) .Print the dictionary generated and the series should include both 1 and k.Sample input:8Sample output:{1: 1, 2: 4, 3: 9, 4: 16, 5: 25, 6: 36, 7: 49, 8: 64}
 
